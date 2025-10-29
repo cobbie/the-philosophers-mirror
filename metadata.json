@@ -1,0 +1,5 @@
+{
+  "name": "Philosophical Quote Generator",
+  "description": "A web application that provides a relevant philosophical quote based on the user's described feelings for the day, using AI to find an appropriate response.",
+  "requestFramePermissions": []
+}
